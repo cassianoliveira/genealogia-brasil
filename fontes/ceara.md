@@ -8,7 +8,7 @@ Guia montado pelo Claude em 26/12/2026 e conferido nas páginas oficiais. Em 12/
 |---|---|---|---|
 | [Registro civil do Ceará](https://www.familysearch.org/search/collection/4157393), FamilySearch | Nascimento, casamento e óbito, 1823 a 2017 | Busca por nome, com conta grátis. Só parte está indexada. No nascimento, o índice guarda os quatro avós como outras pessoas do registro. Veja os [cuidados](#cuidados-daqui) | testado em 12/2026: nascimentos de 1911 e 1913 em Acaraú e óbitos de 1950 a 2016 apareceram na busca por nome. Foram lidos só no índice. Não foi busca de controle: eram nomes procurados, não registros que já se sabia que estavam lá. As imagens de Acaraú não abriram em casa: o site manda ver num centro da FamilySearch ou numa biblioteca afiliada |
 | [Registros da Igreja Católica no Ceará](https://www.familysearch.org/search/collection/2175764), FamilySearch | Batismo, casamento e óbito | Conta grátis. Muito registro está indexado só como "Ceará, Brasil", sem a cidade | testado em 12/2026: batismos de Acaraú (1910), Monsenhor Tabosa (1918) e do século 19 apareceram, quase todos com lugar "Ceará, Brasil". O de 1910 foi lido na imagem; os outros, só no índice |
-| [Papéis de casamento do Arquivo Público](https://www.familysearch.org/pt/records/images/), FamilySearch | Habilitações do casamento civil: pedido assinado, certidão de batismo ou declaração dos pais, nomes dos pais dos noivos, proclamas. Na lista há caixas de 1900 a 1945 | Sem índice de nomes: é folhear. Veja [como achar](#habilitações-de-casamento-do-arquivo-público) | testado em 27/12/2026: 805 grupos de imagens no estado, 18 deles do cartório de Acaraú. Abrimos caixas de Tamboril e de Acaraú em casa, com conta grátis |
+| [Papéis de casamento do Arquivo Público](https://www.familysearch.org/pt/records/images/), FamilySearch | Habilitações do casamento civil: pedido assinado, certidão de batismo ou declaração dos pais, nomes dos pais dos noivos, proclamas. Na lista há caixas de 1900 a 1945 | Sem índice de nomes, mas a busca por texto lê parte das folhas. Veja [como achar](#habilitações-de-casamento-do-arquivo-público) | testado em 27/12/2026: 805 grupos de imagens no estado, 18 deles do cartório de Acaraú. Abrimos caixas de Tamboril e de Acaraú em casa, com conta grátis |
 | [Instituto do Ceará](https://www.institutodoceara.org.br) | Revista em PDF, com testamentos e inventários transcritos | Leitura direta. Boa para entender como um inventário cearense é escrito | não se aplica |
 | [Hemeroteca, por estado](https://memoria.bn.gov.br/hdb/uf.aspx) | Jornais do Ceará | Busca por nome | não feito |
 | Leis municipais que dão nome a rua, praça ou escola | Uma biografia curta da pessoa homenageada: cargo, datas, às vezes os pais | Busque o nome com "lei" e "denomina", ou no site da câmara municipal da cidade. Serve para quem teve cargo ou foi líder local (veja [gente com cargo](../metodos/12-gente-com-cargo.md)) | testado em 12/2026: achou a lei de uma rua de Bela Cruz com a biografia do homenageado |
@@ -40,11 +40,17 @@ Parte desses papéis já está no FamilySearch, fora da busca por nome. Servem q
 1. Abra [Explorar imagens](https://www.familysearch.org/pt/records/images/) e escolha o local **Ceará, Brasil**.
 2. Clique em **Visualizar a pesquisa avançada**.
 3. Em **Criador**, escreva `Arquivo Publico do Estado do Ceará`. Em **Palavra-chave**, a cidade. Clique em **Atualizar**.
-4. Abra a caixa do ano. Cada processo começa por uma folha com os nomes dos noivos.
+4. Anote o número do grupo de imagens de cada caixa (nove algarismos).
+5. Procure na [busca por texto completo](https://www.familysearch.org/pt/search/full-text) com até cinco desses números no campo do grupo de imagens e um sobrenome entre aspas. Com treze números de uma vez, deu erro.
+6. Não achou? Abra a caixa do ano e folheie. Cada processo começa por uma folha com os nomes dos noivos.
+
+Procure também o sobrenome dos irmãos. O noivo que falta pode não estar na caixa, e o processo do irmão traz o pai e a mãe.
 
 Exemplo inventado: o casamento de Bento Jatobá na igreja só diz que ele era viúvo. Na caixa do cartório, a folha em que os noivos declaram a filiação traz o pai, a mãe e onde o pai morreu.
 
 Engana quando:
+- **A busca por texto lê mal a letra.** Vimos 1890 virar 1070 e um nome sumir da frase. Zero não prova ausência: tente grafias antigas e só um pedaço do nome, e confira na imagem.
+- **"Faça sua busca novamente" não é zero.** Às vezes é erro do site. Repita mais tarde, antes de anotar que não achou.
 - **A caixa não aparece na busca.** Uma caixa de Tamboril existe e abre, mas "Tamboril" com esse criador deu zero. Tente sem o criador, e com o local Fortaleza.
 - **O lugar tem xarás.** Há mais de um Tamboril na lista. Com o errado, veio zero. Com o município atual, vieram 30 livros de igreja.
 - **As imagens estão fora de ordem.** O próprio título avisa, em quase todas as caixas de Acaraú.
