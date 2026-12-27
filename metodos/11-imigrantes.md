@@ -32,7 +32,8 @@ A [certidão de naturalização](https://www.gov.br/pt-br/servicos/obter-certida
 | Portugal | [Digitarq](https://digitarq.arquivos.pt), [tombo.pt](https://tombo.pt) (acha os livros de cada freguesia), [Nós, Portugueses](https://nosportugueses.pt/pt/paroquiais), [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/) (famílias já montadas, em poucas regiões). Passaportes nos arquivos distritais |
 | Itália | [Antenati](https://antenati.cultura.gov.it), registro civil por província |
 | Espanha | Registro civil da vila, de 1871 em diante, e o arquivo da diocese. [Passo a passo](#espanha-por-onde-começar) |
-| Alemanha, Japão, Líbano, Síria, Polônia, Ucrânia | falta escrever. Contribua |
+| Polônia | [Geneteka e GenBaza](#polônia-do-índice-ao-livro), índices e livros da Mazóvia |
+| Alemanha, Japão, Líbano, Síria, Ucrânia | falta escrever. Contribua |
 
 ### Portugal: chegar na foto do livro da igreja
 Serve quando você sabe a **freguesia**, que é a paróquia de lá, e o FamilySearch só mostra o índice.
@@ -91,11 +92,30 @@ Serve quando você já sabe a **vila** de onde a pessoa saiu e procura os pais d
 4. **FamilySearch.** Tem coleções por província, muitas só com imagem. Veja quais cidades entram antes de acreditar no zero: a [de Cádiz](https://www.familysearch.org/pt/search/collection/2015325) cita 14 lugares, não a província toda.
 5. **[PARES](https://pares.cultura.gob.es)** reúne os arquivos do governo. No dia do teste ele não carregou para nós.
 
+**Na Galícia, só sabe a aldeia?** No [Nomenclátor da Xunta](https://www.xunta.gal/nomenclator), digite pelo menos três letras em **Lugar**. Confira a paróquia (*Parroquia*) e o município (*Concello*). Se o nome se repetir, use a província e outras pistas da família para separar os lugares.
+
+Exemplo inventado. O papel de Rita Curió diz só “Quenxe”. Na [planilha oficial](https://abertos.xunta.gal/catalogo/territorio-vivienda-transporte/-/dataset/0270/nomenclator-galicia), abra o CSV com ponto e vírgula como separador. Filtre **Nome Lugar NG2025** pelo valor exato Quenxe. Há duas linhas em A Coruña. Redonda (San Pedro) fica no município de Corcubión e Lemaio (Santa Mariña) em A Laracha. A província sozinha não resolve. Se o casamento de Rita indicar Corcubión, comece pelos batismos de San Pedro de Redonda. Se faltar essa pista, confira as duas paróquias.
+
+O [CSV disponível em 27/12/2026](https://abertos.xunta.gal/catalogo/territorio-vivienda-transporte/-/dataset/0270/nomenclator-galicia/001/descarga-directa-ficheiro.csv) é gratuito, sem cadastro. A edição aprovada em 2026 conserva os cabeçalhos NG2003 e NG2025. Compare as grafias e confirme no livro a divisão paroquial da época.
+
 Exemplo inventado: o casamento de Simão Curió, no Brasil, diz que ele nasceu em 1880 na Vila do Cedro, na Espanha. O pedido vai para o registro civil da vila, e a certidão deve dar os pais e os avós.
 
 *Engana* o sobrenome. Lá a pessoa usa dois, o do pai e o da mãe, e no Brasil um deles costuma sumir. Procure pelos dois.
 
 Dica de [gustafonciuu](https://github.com/gustafonciuu), na [issue 19](https://github.com/jotage0410/genealogia-brasil/issues/19). Em 27/12/2026 ele achou, para uma vila de Cádiz, o arquivo da diocese, o contato do registro civil e a lista do arquivo municipal. Nós conferimos o preço da certidão e a coleção de Cádiz. Ainda não sabemos quanto demora a resposta.
+
+### Polônia: do índice ao livro
+
+Se a busca pelo nome não trouxer nada, procure a paróquia. O índice de nomes pode cobrir menos anos que as imagens. Para a mesma vila, confira a religião e a época antes de escolher o livro.
+
+1. Na [busca da Geneteka](https://geneteka.genealodzy.pl/index.php?rid=9680&w=07mz&op=gt), escolha a paróquia e a aba do ato: Urodzenia (nascimentos), Małżeństwa (casamentos) ou Zgony (óbitos). Confira o ano nos [registros indexados](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=07mz). Nos [planos da Mazóvia](https://geneteka.genealodzy.pl/plany.php?wo=MZ), use Ctrl+F para localizar o arquivo pela paróquia. As datas dos planos podem estar desatualizadas.
+2. No [catálogo da GenBaza](https://genbaza.pl/metryki), escolha o arquivo, procure a paróquia e confira a religião. Para Nowy Secymin, abra **AP_Grodzisk Mazowiecki-73** e [Secymin ewangelickie](https://genbaza.pl/metryki/zecrak9w41/ap-grodzisk-mazowiecki-73/secymin-ew), a paróquia evangélica. Escolha o intervalo e o ano. U indica nascimentos, M casamentos e Z óbitos.
+3. Procure a lista alfabética no fim da seção de nascimentos (`SkU`), casamentos (`SkM`) ou óbitos. Ela pode começar na imagem do último registro. Anote o número do **ato**, que pode ser diferente da posição na lista e do número da imagem. Se não houver lista, folheie os atos daquele tipo no ano escolhido.
+4. Se as miniaturas indicarem intervalos de atos, abra o que inclui o seu. Se mostrarem só números de imagens, avance ou volte pelos números dos atos na margem. Confira o nome da pessoa ou do casal e compare os dados disponíveis, como data, aldeia e nomes dos pais, quando constarem. Se o nascimento foi em dezembro, veja também o livro do ano seguinte.
+
+Exemplo inventado. Rita Curió procura o casamento dos bisavós. A lista remete ao ato 5. Ela abre a miniatura `05-06` e confere os dois cônjuges antes de anotar os pais.
+
+**Controle em 27/12/2026.** Para Nowy Secymin, os planos citavam nascimentos a partir de 1868, mas a relação de registros indexados indicava 1857 a 1920. Confira o ano desejado mesmo dentro do intervalo. Na GenBaza, abrimos grátis e sem login o índice de 1864 em polonês e atos de 1874 em russo. Se atingir o limite diário de imagens para visitantes, anote onde parou e volte outro dia. Isso não indica uma lacuna no livro. Respeite as [regras de consulta](https://genbaza.pl/en/regulamin).
 
 ## Antes de 1822
 Português no Brasil colonial: [Projeto Resgate](https://resgate.bn.gov.br), com papéis do Arquivo Histórico Ultramarino por capitania. A base "Movimentação de Portugueses no Brasil", do [Arquivo Nacional](https://www.gov.br/arquivonacional/pt-br/servicos/bases-de-dados/bases), tem 64 mil registros de 1808 a 1842, com idade, profissão e até descrição física.
