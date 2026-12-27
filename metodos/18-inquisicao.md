@@ -60,8 +60,8 @@ Livro e base são pista com página. Duas obras que repetem a mesma genealogia, 
 Quem ia à mesa do visitador, para denunciar ou confessar, dizia primeiro quem era: terra, pais, idade, cônjuge, ofício e onde morava. Isso vale para cristão-velho também. É um registro de 1591 a 1595, época em que é difícil achar livro de igreja no Nordeste.
 
 **Os livros**
-- *Primeira Visitação do Santo Ofício às Partes do Brasil: Denunciações e Confissões de Pernambuco, 1593-1595* (Recife, FUNDARPE, 1984). Reúne em fac-símile as edições de 1929 e de 1970. Cobre também Itamaracá e Paraíba. Há PDF com texto pesquisável, digitalizado pelo Google, no [Scribd](https://pt.scribd.com/document/446009381/Primeira-Visitacao-do-Santo-Oficio-OCR-pdf). O site pode pedir conta para baixar, e o Claude não abre: a pessoa baixa, o Claude lê.
-- Bahia, 1591 a 1593: há um volume de confissões e um de denunciações, publicados por Capistrano de Abreu. Não testamos.
+- *Primeira Visitação do Santo Ofício às Partes do Brasil: Denunciações e Confissões de Pernambuco, 1593-1595* (Recife, FUNDARPE, 1984). Reúne em fac-símile as edições de 1929 e de 1970. Cobre também Itamaracá e Paraíba. Há PDF com texto pesquisável no [Internet Archive](https://archive.org/details/primeira-visitacao-do-santo-oficio-as-partes-do-brasil-denunciacoes-de-pernambuco_202212), grátis e sem conta.
+- Bahia, 1591 a 1593: há um volume de confissões e um de denunciações, publicados por Capistrano de Abreu. O de [confissões, na edição de 1922](https://archive.org/details/primeiravisita00sociuoft), está no Internet Archive, também grátis. A leitura automática dele erra muito: "cristão" vira "eristáo". Não pesquisamos nele. O de denunciações não achamos impresso.
 
 **Como fazer**
 1. Procure a pessoa no índice de nomes. No livro de Pernambuco são dois, um no fim das denunciações e outro no fim das confissões.
