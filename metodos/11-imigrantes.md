@@ -73,6 +73,42 @@ Três cuidados:
 
 Testado em 27/12/2026. No mesmo dia o site do governo dos Açores, onde ficam as fotos, barrou a nossa conexão, e os filmes de lá que tentamos no FamilySearch só abrem em centro parceiro. Se acontecer com você, não tente contornar: anote o livro e peça ao arquivo.
 
+### Braga: a ficha do passaporte já traz os pais
+Serve em dois casos: você só sabe que a pessoa veio do Minho e quer a freguesia, ou já sabe a freguesia e quer subir pelos livros de igreja. O [Arquivo Distrital de Braga](https://pesquisa.adb.uminho.pt) é grátis e abre sem login.
+
+**1. Procure a pessoa pelo nome.** Três coleções têm ficha de texto, pessoa por pessoa:
+
+| Coleção | O que a ficha costuma dizer | Tamanho |
+|---|---|---|
+| Registo do passaporte (vimos de 1868 a 1913) | terra, idade, estado civil, destino, ofício e, muitas vezes, o pai ou a mãe | mais de 52 mil fichas |
+| Processo do passaporte (1895 a 1966) | pai, mãe, freguesia e concelho | mais de 50 mil |
+| Inquirição de genere (1620 a 1911), que é a investigação da família de quem ia ser padre | pai, mãe e freguesia | mais de 36 mil |
+
+1. Na página inicial, escreva em **Todos os campos** o nome e a palavra da coleção: `passaporte Jatobá Barcelos`. Clique em **Pesquisar**.
+2. Muito resultado? Junte o nome do pai ou da mãe, ou o destino. A busca lê a ficha inteira.
+3. **Use a cidade, não o país.** `passaporte Brasil` deu 8.336 fichas. `passaporte Rio Janeiro` deu 35.687: quase todas dizem só a cidade.
+4. Ninguém virou padre na família? Procure um irmão ou tio com o mesmo sobrenome e a mesma freguesia. Os pais dele podem ser os seus.
+
+**2. Abra o livro da freguesia.**
+1. Busque `Paróquia de` e o nome da freguesia. Abra a ficha.
+2. Clique em **Pesquisar nos descendentes**, à direita. Aparecem os livros, com os anos.
+3. Abra o livro e clique em **Visualizar**.
+
+São 445 paróquias, de 12 concelhos: Amares, Barcelos, Braga, Cabeceiras de Basto, Celorico de Basto, Esposende, Fafe, Póvoa de Lanhoso, Terras de Bouro, Vieira do Minho, Vila Nova de Famalicão e Vila Verde. Os livros de Guimarães ficam em outro arquivo, mas os passaportes de lá estão aqui.
+
+**3. Suba pelo casamento, não pelo batismo.** O casamento diz os pais dos dois noivos e a freguesia de cada um. O ciclo é: batismo da pessoa, casamento dos pais uns anos antes, e de novo. O noivo de fora leva você ao livro da freguesia vizinha.
+
+Exemplo inventado: o casamento de Bento Jatobá e Rita Curió, em 1714, diz que ele é de outra freguesia, filho de Simão Jatobá e Ana Sabiá. Abra os casamentos dessa freguesia entre 1670 e 1690 e procure Simão e Ana. Ali estão os avós de Bento.
+
+*Engana* de cinco jeitos:
+- **Zero não prova.** A ficha pode não ter os pais, e o sobrenome da criança pode não ser o que ela usou depois.
+- **Passaporte não prova embarque.**
+- **A ficha não tem a foto.** Nas que olhamos, os passaportes e as inquirições só têm o resumo. Para ver o papel, peça ao arquivo.
+- **O livro pode faltar.** Uma freguesia não tinha casamentos entre 1621 e 1669. Nesse buraco, os óbitos ajudam: dizem de quem a pessoa era mulher e o lugar onde morava. Há também folhas costuradas fora de ordem: veja o ano de cada página.
+- **O site cansa.** Abrindo muitas imagens seguidas, ele passou a cortar a conexão. Vá devagar e não baixe o livro inteiro.
+
+Testado em 28/12/2026 por [cassianoliveira](https://github.com/cassianoliveira) com o Claude. Livros: cinco freguesias de Barcelos e Famalicão, com casamentos de 1613 a 1714 lidos na imagem. Fichas: em 600 registos de passaporte tirados de pontos diferentes da lista, 437 davam pai ou mãe; em 180 processos, 165; em 240 inquirições, 238. Não pedimos nenhum processo ao arquivo.
+
 ### Madeira: o livro de igreja com foto
 Serve quando você sabe a **freguesia** da Madeira e quer ver o livro.
 
