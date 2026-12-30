@@ -95,7 +95,7 @@ Exemplo inventado: a família conta que Simão Jatobá "mandou na Vila do Ipê".
 
 *Engana* porque a lista não dá pais, idade nem cônjuge: sozinha, é pista, e há muito xará de uma cidade para outra. O nome da aba vem cortado ("LAVRAS DA MANGA"). A grafia muda (Sousa e Souza). Os outros anos da página são de eleição para deputado, senador, governador ou presidente. Use para quem já morreu: nos anos mais novos, muita gente está viva.
 
-Testado em 29/12/2026: baixamos 1947, 1958, 1970, 1982, 1988 e 1992. Como controle, procuramos dois prefeitos que já conhecíamos por outra fonte, eleitos em 1958 e em 1970, e os dois estavam lá.
+Testado em 29/12/2026: baixamos 1947, 1958, 1970, 1982, 1988 e 1992. Como controle, procuramos dois prefeitos que já conhecíamos por outra fonte, eleitos em 1958 e em 1970, e os dois estavam lá. Dica de [cassianoliveira](https://github.com/cassianoliveira), no [PR 510](https://github.com/jotage0410/genealogia-brasil/pull/510).
 
 ## Cuidados daqui
 
