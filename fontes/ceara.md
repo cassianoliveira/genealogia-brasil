@@ -68,7 +68,7 @@ Procure também o sobrenome dos irmãos. O noivo que falta pode não estar na ca
 
 Exemplo inventado: o nascimento de Rita Curió, de 1902, aparece no índice, mas a imagem está fechada. O irmão, Bento, casou em 1931. Na caixa de 1931 está a certidão dele, pedida pela mãe em 1929, com os quatro avós dos dois.
 
-*Engana* porque a certidão é cópia, e muitas saíram de registro feito décadas depois do parto: os avós são o que o declarante disse naquele dia. E nem todo processo tem certidão; em muitos há só uma declaração. Testado em 29/12/2026, em um caso de Acaraú: a certidão abriu e foi lida na imagem, enquanto o nascimento de dois irmãos só abria em centro da FamilySearch. Chegamos a ela pela aba Fontes de uma ficha da árvore coletiva, e não folheando a caixa.
+*Engana* porque a certidão é cópia, e muitas saíram de registro feito décadas depois do parto: os avós são o que o declarante disse naquele dia. E nem todo processo tem certidão; em muitos há só uma declaração. Testado em 29/12/2026, em um caso de Acaraú: a certidão abriu e foi lida na imagem, enquanto o nascimento de dois irmãos só abria em centro da FamilySearch. Chegamos a ela pela aba Fontes de uma ficha da árvore coletiva, e não folheando a caixa. Dica de [cassianoliveira](https://github.com/cassianoliveira), no [PR 508](https://github.com/jotage0410/genealogia-brasil/pull/508).
 
 Exemplo inventado: o casamento de Bento Jatobá na igreja só diz que ele era viúvo. Na caixa do cartório, a folha em que os noivos declaram a filiação traz o pai, a mãe e onde o pai morreu.
 
