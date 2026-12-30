@@ -146,6 +146,20 @@ Testado em 29/12/2026: li cada lei no site oficial. Ainda não pedi uma escritur
 ## Certidão que dá outro avô
 Quando a certidão de um irmão traz um avô diferente, não troque a árvore na hora. Compare os sobrenomes: se o "avô" tem o sobrenome de solteira da avó, pode ser o pai dela. Aí o papel trocou o avô pelo bisavô.
 
+### Duas certidões do mesmo ato, dois sobrenomes para o avô
+
+A mesma certidão, pedida duas vezes em anos diferentes, pode voltar com filiações diferentes. Quem copia o assento à mão troca uma palavra sem perceber, e o erro passa para as cópias seguintes.
+
+1. Não escolha entre as duas. Peça o **inteiro teor**, que copia o assento como está no livro.
+2. Procure o **óbito** da própria pessoa: ele repete a filiação por outro caminho e costuma desempatar.
+3. Compare também o número da folha. Se as duas discordarem, peça pelo **termo e pela data**, que mudam menos que a folha, e confie na folha que dois papéis independentes repetem.
+
+Exemplo inventado: a certidão de 1969 do casamento de Bento Jatobá diz que ele é filho de "Simão Ipê Jatobá"; a de 2009, do mesmo livro e do mesmo termo, diz "Simão Ipê de Souza". Uma marca a folha 188, a outra, 118.
+
+*Engana* quando o sobrenome que apareceu é o da mãe ou o do avô materno: aí pode não ser erro de cópia, e sim o escrivão pegando outro nome da mesma família. E a certidão mais antiga costuma estar mais perto do livro, mas não sempre: a de 1969 pode ser uma cópia de cópia.
+
+Testado em 29/12/2026: li, na imagem, duas certidões de um mesmo casamento de 1950, tiradas em 1969 e em 2009. Elas dão sobrenomes diferentes para o pai do noivo e folhas diferentes para o mesmo termo. O inteiro teor **ainda não foi pedido**, então não sei qual das duas está certa. Dica de [felipecunha11-rgb](https://github.com/felipecunha11-rgb), no [PR 427](https://github.com/jotage0410/genealogia-brasil/pull/427).
+
 **O pai casou mais de uma vez? Confira se a avó materna não é a sogra do outro casamento.** Em registro feito muitos anos depois, quem fala é o pai, já velho, e às vezes já viúvo de duas mulheres. O nome da primeira sogra pode entrar no lugar do nome da segunda.
 
 1. Monte a lista dos casamentos do pai, com os pais de cada noiva.
@@ -156,7 +170,7 @@ Quando a certidão de um irmão traz um avô diferente, não troque a árvore na
 
 Exemplo inventado: Bento Jatobá ficou viúvo de Clara, filha de Joana Sabiá, e casou com Rita, filha de Ana Curió. Em 1932, já com mais de 70 anos, registrou os filhos de Rita e deu Joana Sabiá como avó materna de todos. O batismo de Clara mostra que Joana era a mãe dela, e não de Rita.
 
-*Engana* porque o papel pode estar certo e a árvore, errada. Também pode haver duas mulheres de mesmo nome. Até achar o casamento, guarde os dois nomes e não escolha. É o que vimos em 29/12/2026, em um caso do Ceará: a avó da certidão tardia tem o nome da mulher do primeiro sogro, lido num batismo da época. O casamento que decide **ainda não foi lido**, então isto é um alerta, não uma regra.
+*Engana* porque o papel pode estar certo e a árvore, errada. Também pode haver duas mulheres de mesmo nome. Até achar o casamento, guarde os dois nomes e não escolha. É o que vimos em 29/12/2026, em um caso do Ceará: a avó da certidão tardia tem o nome da mulher do primeiro sogro, lido num batismo da época. O casamento que decide **ainda não foi lido**, então isto é um alerta, não uma regra. Dica de [cassianoliveira](https://github.com/cassianoliveira), no [PR 509](https://github.com/jotage0410/genealogia-brasil/pull/509).
 
 ## Pai em branco no nascimento
 Só a mãe no papel, ou "filho ilegítimo", não quer dizer que ninguém sabia quem era o pai. Muitas vezes era a regra do cartório:
