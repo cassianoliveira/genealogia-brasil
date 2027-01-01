@@ -72,7 +72,7 @@ Nas fichas que vieram da base antiga de 1995 (elas dizem "Este registo foi migra
 
 **Abreviaturas que aparecem muito:** "xpã noua" e "xpão nouo" (cristã-nova, cristão-novo), "mor.or" (morador), "q" (que), "dto" (dito), "recon." (reconciliada), números em romano minúsculo ("xxbj" é 26).
 
-**Mancha de água** é comum e apaga o meio da folha. O nome que falta numa folha pode estar na margem, no pé da página, na abjuração ou num depoimento.
+**Mancha de água** é comum e apaga o meio da folha. O nome que falta numa folha pode estar na margem, no pé da página, na abjuração ou num depoimento. Antes de desistir, [tire o fundo por conta](06-leitura-de-documentos.md#tinta-debaixo-de-mancha-tire-o-fundo-por-conta).
 
 ## Cruzar com o que já foi publicado
 

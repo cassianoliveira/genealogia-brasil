@@ -132,6 +132,31 @@ O primeiro diz se o antepassado comum já está na árvore. Se não está, mostr
 7. Confira o ano pelos vizinhos da folha. O padre também erra.
 8. Passe a data para número. `python3 ferramentas/datas.py ler "a cinco do corrente" --do-papel 20/05/1880` resolve data por extenso, mês abreviado, festa da igreja e idade ("de dois mezes").
 
+### Tinta debaixo de mancha: tire o fundo por conta
+Serve quando a foto é colorida ou cinza e uma mancha de água escureceu parte da folha. Aumentar o contraste escurece a mancha junto. Esta conta compara cada ponto com a média do que está em volta: a mancha, que muda devagar, quase some, e a letra, que muda de repente, fica.
+
+1. Baixe a foto no maior tamanho que o site oferecer.
+2. Peça ao Claude: "limpe a mancha desta foto com a conta do guia de leitura". Ou salve o texto abaixo como `limpa.py` e rode `python3 limpa.py foto.jpg limpa.png`. Precisa de `pip install pillow numpy`.
+3. Ficou apagado ou com contorno em volta das letras? Mude o 22, que é o tamanho da vizinhança, para perto de duas vezes a grossura de uma linha escrita.
+4. Leia a foto limpa **ao lado da original**.
+
+```python
+import sys
+import numpy as np
+from PIL import Image, ImageFilter
+
+foto = Image.open(sys.argv[1]).convert("RGB").split()[1]  # canal verde
+fundo = foto.filter(ImageFilter.BoxBlur(22))
+razao = np.asarray(foto, float) / np.maximum(np.asarray(fundo, float), 1)
+Image.fromarray(np.clip((razao - 0.5) * 400, 0, 255).astype("uint8")).save(sys.argv[2])
+```
+
+Exemplo inventado: numa folha de 1543, só se lia "filha de Simão J...". Limpa, aparece "Jatobá", e a palavra seguinte continua ilegível. Transcreva `Jatobá [?]` e deixe a outra como `[ilegível]`.
+
+*Engana* porque a conta também realça sujeira, tinta do verso e marca d'água, que podem virar letra. Ela não traz de volta o que a água levou. Só vale o que você também consegue ver, fraco, na original. Guarde a original e diga, na transcrição, que usou foto tratada.
+
+Testado em 31/12/2026, com a conta feita no navegador, em folhas manchadas de dois processos da década de 1540: saíram nomes que a foto comum não deixava ler, e o meio de três folhas continuou ilegível. O texto em Python acima faz a mesma conta; foi rodado em folhas de tinta clara, e as letras ficaram mais escuras. Dica de [cassianoliveira](https://github.com/cassianoliveira).
+
 A máquina troca "sessenta" por "setenta". Toda data que pesa numa conclusão se lê na foto.
 
 **A transcrição automática pode pular o "digo".** O escrivão errava um nome, escrevia "digo" e corrigia na mesma linha, sem riscar nada. A máquina copia o nome errado e perde a correção, ou põe a madrinha no lugar da mãe. Antes de descartar uma página porque "os pais são outros", procure o "digo" na imagem.
